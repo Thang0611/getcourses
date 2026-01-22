@@ -1,0 +1,8 @@
+# Danh sách ví dụ các khóa học Udemy
+# Mỗi dòng một URL, có thể comment bằng dấu #
+
+https://www.udemy.com/course/japanese-n5-course-vn
+
+# Thêm các URL khác ở đây:
+# https://www.udemy.com/course/japanese-n4-course-vn
+# https://www.udemy.com/course/japanese-n3-course-vn

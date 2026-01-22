@@ -1,0 +1,38 @@
+# Cookies - KHÔNG commit vào Git!
+cookies.txt
+*.cookies
+cookies_*.txt
+
+# Output files
+*.json
+*.csv
+udemy_courses*.json
+udemy_courses*.csv
+
+# Test results
+test_results.json
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
